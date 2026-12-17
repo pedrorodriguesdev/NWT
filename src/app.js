@@ -546,7 +546,7 @@ function handleClick(event) {
     return;
   }
   const routeTarget = event.target.closest('[data-route]');
-  if (routeTarget) { go(routeTarget.dataset.route); return; }
+  if (routeTarget) { closeModal(); go(routeTarget.dataset.route); return; }
   const actionTarget = event.target.closest('[data-act]');
   if (!actionTarget) return;
   const action = actionTarget.dataset.act;
